@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+        <style>
+           
+
+           
+.gallery-container {
+    
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; 
+    max-width: 1200px; 
+    margin: 40px auto; 
+    padding: 0 20px;
+}
+
+
+.gallery-item {
+    background-color: #ff0000;
+    border-radius: 10px; 
+    overflow: hidden; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease-in-out; 
+}
+
+
+.gallery-item:hover {
+    transform: scale(1.05); 
+}
+
+
+.gallery-item img {
+    width: 80%; 
+    height: 80px; 
+    object-fit: cover; 
+    display: block; 
+}
+
+
+section h2 {
+    text-align: center;
+    color: #4CAF50; 
+    margin-top: 50px;
+    font-size: 2.5em;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000000; 
+    color: #333; 
+}
+
+
+header {
+    background-color: #ff0000;
+    color: rgb(0, 0, 0);
+    padding: 20px 0;
+    text-align: center; 
+}
+
+
+section {
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(255, 0, 0, 0.1);
+    max-width: 1200px;
+    margin-left: auto; 
+    margin-right: auto; 
+    text-align: center; 
+
+
+
+    }
+
+section h2 {
+    color: #dd146f;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+
+.services-container {
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+}
+
+.service-category {
+    flex: 1; 
+    min-width: 280px; 
+    padding: 20px;
+    background-color: #c3336d; 
+    border-radius: 5px;
+    text-align: center; 
+}
+
+.service-category h3 {
+    color: #ff0000;
+    margin-bottom: 15px;
+    text-align: center; 
+}
+
+.service-category ul {
+    list-style: none; 
+    padding: 0;
+}
+
+.service-category ul li {
+    margin-bottom: 10px;
+}
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Fotos más pequeñas */
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+  padding: 20px;
+}
+
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 12px; 
+  border: 4px solid #e91e63; 
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.4); 
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+.gallery-item img {
+  width: 100%; 
+  height: 180px; 
+  object-fit: cover;
+  display: block;
+  border-radius: 8px; 
+}
+
+/* Efecto hover */
+.gallery-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.6);
+}
+
+
+
+
+footer {
+    background-color: #333;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+     
+
+
+
+
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: white;
+      background-color: #000000;
+    }
+
+    
+    header {
+      width: 100%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 1000;
+    }
+
+    header .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #e91e63;
+    }
+
+    
+  .hero {
+ height: 100vh;
+  background: url('img/Gif.Gif.gif') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 80px;
+  color: white;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.hero-content h1 span {
+  color: #e91e63;      
+  font-weight: 900;    
+  text-transform: uppercase; 
+  letter-spacing: 2px; 
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7); 
+}
+
+    .hero-content span {
+      color: #e91e63;
+      font-weight: bold;
+    }
+
+    .btns {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btns a {
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-1 {
+      background: #e91e63;
+      color: white;
+    }
+
+    .btn-1:hover {
+      background: #c2185b;
+    }
+
+    .btn-2 {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    .btn-2:hover {
+      background: white;
+      color: black;
+    }
+
+    
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      font-size: 28px;
+      padding: 15px;
+      border-radius: 50%;
+      text-align: center;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .whatsapp:hover {
+      transform: scale(1.1);
+    }
+
+  </style>
+</head>
+<body>
+
+
+  <!-- Header -->
+  <header>
+    <img class="logo" src="img/veterinario.png" alt="white" width="50px" height="50px">
+    <div class="logo">🐾 .Colina Canine JuanP🐾</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#Nosotros">Nosotros</a></li>
+        <li><a href="#nuestrosservicios">Servicios</a></li>
+        <li><a href="#Ubicación">Ubicación</a></li>
+        <li><a href="#Contactanos">Contáctanos</a></li>
+        <li><a href="#galeria">Galería</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+   <section id="inicio">
+ <section class="hero">
+  <div class="hero-content">
+    <p>BIENVENIDOS A COLINA CANINE CENTER JP</p>
+    <h1>Somos un <span>centro especializado</span><br>en caninos de todas las razas</h1>
+  </div>
+</section>
+
+<section id="Nosotros">
+  <h2>Nuestra Historia</h2>
+  <div class="nosotros-container">
+    <img src="img/istockphoto-1270582334-612x612.jpg" alt="Nuestra historia" class="nosotros-img">
+    <div class="nosotros-texto">
+      <p>
+        En Colina Canine Center JP, nuestra pasión por los animales nos impulsa a brindar el mejor cuidado veterinario...
+      </p>
+      <p>
+        Nos enorgullece ser parte de la comunidad, promoviendo la salud y felicidad de tus fieles compañeros...
+      </p>
+    </div>
+  </div>
+</section>
+  </section>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/573001112233" target="_blank" class="whatsapp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  </section>
+  <main>
+
+      </section id="Servicios">
+        <section class="gallery-section">
+            <h2>Servicios</h2>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="img/descarga.jpeg" alt="Perro golden">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/images (1).jpeg" alt="Cachorro comiendo">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/images (2).jpeg" alt="Perro en estética">
+                </div>
+                </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <section id="nuestrosservicios">
+        <section class="services-section">
+            <h2>Nuestros Servicios</h2>
+            <div class="services-container">
+                <div class="service-category">
+                    <h3>Servicios Médicos</h3>
+                    <ul>
+                        <li>Desparasitación</li>
+                        <li>Vacunación</li>
+                        <li>Consulta General</li>
+                        <li>Rayos X</li>
+                        <li>Cirugías</li>
+                    </ul>
+                </div>
+                <div class="service-category">
+                    <h3>Peluquería y Estética</h3>
+                    <ul>
+                        <li>Baños</li>
+                        <li>Cortes de pelo</li>
+                        <li>Limpieza de oídos</li>
+                        <li>Corte de uñas</li>
+                        <li>Peinados</li>
+                    </ul>
+                </div>
+                <div class="service-category">
+                    <h3>Productos y Accesorios</h3>
+                    <p>Alimentación, Juguetes, Accesorios, Medicamentos, Vitaminas</p>
+                </div>
+            </div>
+        </section>
+
+    
+        </section>
+    </main>
+
+   
+
+        <section>
+          <section id="galeria">
+    <h2>Nuestra Galería</h2>
+    <div class="gallery-container">
+        <div class="gallery-item">
+            <img src="img/istockphoto-1270582334-612x612.jpg" alt="Perro feliz">
+        </div>
+        <div class="gallery-item">
+            <img src="img/istockphoto-1430842114-612x612.jpg" alt="Perro comiendo">
+        </div>
+        <div class="gallery-item">
+            <img src="img/istockphoto-1493161809-612x612.jpg" alt="Perro pequeño">
+        </div>
+        <div class="gallery-item">
+            <img src="img/istockphoto-1497909628-612x612.jpg" alt="Perro y gato">
+        </div>
+        <div class="gallery-item">
+            <img src="img/istockphoto-1845512061-612x612.jpg" alt="Perro grande">
+        </div>
+        <div class="gallery-item">
+            <img src="img/istockphoto-1954361761-612x612.jpg" alt="Perro feliz">
+        </div>
+        <div class="gallery-item">
+            <img src="img/istockphoto-583689556-612x612.jpg" alt="Cachorro">
+        </div>
+        <div class="gallery-item">
+            <img src="istockphoto-1253291773-612x612.jpg" alt="Perro peluqueria">
+        </div>
+    </div>
+</section>
+        </section>
+
+<section id="Ubicación">
+</section>
+<section id="Ubicación" class="ubicacion">
+  <h2>Cómo llegar</h2>
+  <div class="map-container">
+    <iframe 
+       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3031.8304202744234!2d-75.37551282647696!3d6.17253302714536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e46918586b045b7%3A0x5a076271b633895b!2sColina%20Canine%20Center!5e1!3m2!1ses!2sco!4v1756840831156!5m2!1ses!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </iframe>
+  </div>
+</section>
+            </section>
+            <section id="Contactanos">
+                <h2>Contáctanos</h2>
+                <p>Teléfono: +57 3011146039</p>
+                <p>Email: veterinariacaroline@gmail.com</p>
+                <p>C. 50 #81a 47, Calasanz, Medellín, La América, Medellín, Antioquia</p>
+
+            </section>
+            <footer>
+        <p>&copy; 2025 Veterinaria Colina Canine JP. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
